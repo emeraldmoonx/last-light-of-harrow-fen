@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Light of Harrow Fen</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #070d10; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="fen" aria-label="Last Light of Harrow Fen: a wicksmith survives a drowning fen by gathering reeds, bogwood, flint and glowcap, crafting wardfires that hold the dark back, and keeping health and hunger up through the day and the night"></canvas>
+<p id="spoken" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
